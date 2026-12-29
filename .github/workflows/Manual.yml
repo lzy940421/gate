@@ -66,6 +66,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
+          EDGE_HOSTS: "icook.tw:443,cf.777791.xyz:443,cf2.996616.xyz:443,hsl.upstate.edu:443,gitlab.com:443,store.rg-adguard.net:443,ip.sb:8443,www.galgamex.net:443"
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
